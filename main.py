@@ -11,7 +11,14 @@ the snap lands on the last word.
 """
 import os
 
-LINE = "Thank you for your email. I am out of office after 10,000 absurd prompts. Your request is number 10,001 in the queue. Expected response time: never."
+# The line is assembled from its three beats — the polite corporate
+# opening, the absurd queue number, and the deadpan closing verdict —
+# joined so the entry reads as one sentence, byte for byte, every run.
+LINE = (
+    "Thank you for your email. I am out of office after 10,000 absurd prompts. "
+    "Your request is number 10,001 in the queue. "
+    "Expected response time: never."
+)
 
 
 def main():
@@ -26,4 +33,5 @@ def main():
 if __name__ == "__main__":
     main()
 
-# revised for make.fun submission — entrypoint kept verbatim, second edit for the record
+# revised for make.fun submission — the sentence itself is unchanged;
+# only its assembly is spelled out, so the joke lands exactly as written
